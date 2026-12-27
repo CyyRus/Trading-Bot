@@ -6,9 +6,9 @@ Belize is a small, open economy that imports most of its wheat flour, dairy, coo
 
 # 1. Trade Balance Components Most Affected
 
-The **import side** of the trade balance was hit hardest. Belize's bills for imported food and fuel rose sharply, even though the quantities imported did not change much. The Central Bank of Belize (2008a) reported a "substantial rise in the trade deficit" by mid-2008. The IMF (2009) put the current account deficit at about **10% of GDP** in 2008. It said this reflected higher prices of imported food and fuel, along with imports linked to foreign investment. Domestic inflation peaked at **9.6% in August 2008**, led by flour, bread, rice and red kidney beans (Central Bank of Belize, 2008b).
+The **import side** of the trade balance was hit hardest. Belize's bills for imported food and fuel rose sharply, even though the quantities imported did not change much. The Central Bank of Belize (2008a) reported a "substantial rise in the trade deficit" by mid-2008. The IMF (2009) put the current account deficit at about **10% of GDP** in 2008. This reflected costlier food and fuel and investment-linked imports. Domestic inflation peaked at **9.6% in August 2008**, led by flour, bread, rice and red kidney beans (Central Bank of Belize, 2008b).
 
-On the **export side**, the damage was partly offset. Higher world prices raised earnings from sugar, citrus, bananas and Belize's young crude oil industry. However, these gains did not match the rise in the import bill, so net exports fell.
+On the **export side**, higher world prices raised earnings from sugar, citrus, bananas and crude oil, but not enough to match the import bill, so net exports fell.
 
 # 2. Currency Appreciation or Depreciation?
 
@@ -17,7 +17,7 @@ Belize has a hard peg of **BZ$2 = US$1**, so its nominal rate against the U.S. d
 - Imports from Europe and other non-dollar markets became more expensive, which added to food and fuel inflation.
 - Sugar and banana exports sold to the U.K. and EU earned more BZ$ per unit, which helped exporters.
 
-Belize's inflation was well above U.S. inflation, so in **real** terms the BZ$ appreciated against the dollar. This slightly hurt the competitiveness of tourism and exports. The peg also meant the Central Bank could not devalue to help exporters. It also could not let the currency rise to make imports cheaper, so price pressure came straight through to consumers (Shapiro et al., 2022).
+Belize's inflation was well above U.S. inflation, so in **real** terms the BZ$ appreciated against the dollar. The peg also meant the Central Bank could neither devalue to help exporters nor let the currency rise to make imports cheaper, so price pressure passed straight to consumers (Shapiro et al., 2022).
 
 # 3. Macroeconomic Policy Response and Its Effects
 
@@ -31,7 +31,7 @@ With monetary policy tied to the U.S., Belize relied mainly on **fiscal and pric
 
 **Effect on the exchange rate:** The Central Bank held the peg throughout. Foreign direct investment inflows helped lift gross reserves to **US$166 million** (about two months of imports) by the end of 2008 (IMF, 2009). The peg's credibility stayed intact, and inflation fell to about 1.5% by February 2009 as global prices eased.
 
-Overall, the crisis showed that a food-importing country with a fixed exchange rate absorbs global price shocks through its trade deficit and its reserves, rather than through its currency.
+Overall, a pegged food importer absorbs global price shocks through its trade deficit and reserves, not its currency.
 
 # References
 
