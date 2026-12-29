@@ -35,16 +35,16 @@ Overall, a pegged food importer absorbs global price shocks through its trade de
 
 # References
 
-Central Bank of Belize. (2008a). *Quarterly review: June 2008*. https://www.centralbank.org.bz/detail-pages/publication/quarterly-review---june-2008
+Central Bank of Belize. (2008a). *Quarterly review: June 2008*. <https://www.centralbank.org.bz/detail-pages/publication/quarterly-review---june-2008>
 
-Central Bank of Belize. (2008b). *Monthly economic report: August 2008*. https://www.centralbank.org.bz/detail-pages/publication/monthly-economic-report---august-2008
+Central Bank of Belize. (2008b). *Monthly economic report: August 2008*. <https://www.centralbank.org.bz/detail-pages/publication/monthly-economic-report---august-2008>
 
-Channel 5 Belize. (2008). *Flour price increase* [News report]. https://archive.channel5belize.com/?p=4538
+Channel 5 Belize. (2008). *Flour price increase* [News report]. <https://archive.channel5belize.com/?p=4538>
 
-International Monetary Fund. (2009). *IMF Executive Board concludes 2009 Article IV consultation with Belize* (Public Information Notice No. 09/58). https://www.imf.org/en/News/Articles/2015/09/28/04/53/pn0958
+International Monetary Fund. (2009). *IMF Executive Board concludes 2009 Article IV consultation with Belize* (Public Information Notice No. 09/58). <https://www.imf.org/en/News/Articles/2015/09/28/04/53/pn0958>
 
-Monaghan, E. (2009). Global food crisis. *Great Decisions*, 65–76. http://www.jstor.org/stable/43681084
+Monaghan, E. (2009). Global food crisis. *Great Decisions*, 65–76. <http://www.jstor.org/stable/43681084>
 
-Shapiro, D., MacDonald, D., & Greenlaw, S. A. (2022). *Principles of macroeconomics* (3rd ed.). OpenStax. https://openstax.org/details/books/principles-macroeconomics-3e
+Shapiro, D., MacDonald, D., & Greenlaw, S. A. (2022). *Principles of macroeconomics* (3rd ed.). OpenStax. <https://openstax.org/details/books/principles-macroeconomics-3e>
 
-U.S. Embassy Belmopan. (2008). *Cable 08BELMOPAN235*. https://wikileaks.jcvignoli.com/cable_08BELMOPAN235
+U.S. Embassy Belmopan. (2008). *Cable 08BELMOPAN235*. <https://wikileaks.jcvignoli.com/cable_08BELMOPAN235>

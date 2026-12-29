@@ -56,8 +56,8 @@ The post-2008 euro crisis showed that currency risk comes from expectations, int
 
 # References
 
-Ortega, E., Osbat, C., & Rubene, I. (2020). The transmission of exchange rate changes to euro area inflation. *ECB Economic Bulletin, 3/2020*. European Central Bank. https://www.ecb.europa.eu/pub/economic-bulletin/articles/2020/html/ecb.ebart202003_01~7fc0abdec2.en.html
+Ortega, E., Osbat, C., & Rubene, I. (2020). The transmission of exchange rate changes to euro area inflation. *ECB Economic Bulletin, 3/2020*. European Central Bank. <https://www.ecb.europa.eu/pub/economic-bulletin/articles/2020/html/ecb.ebart202003_01~7fc0abdec2.en.html>
 
-Rajković, M., Bjelić, P., Jaćimović, D., & Verbič, M. (2020). The impact of the exchange rate on the foreign trade imbalance during the economic crisis in the new EU member states and the Western Balkan countries. *Economic Research-Ekonomska Istraživanja, 33*(1), 182–203. https://doi.org/10.1080/1331677X.2019.1708771
+Rajković, M., Bjelić, P., Jaćimović, D., & Verbič, M. (2020). The impact of the exchange rate on the foreign trade imbalance during the economic crisis in the new EU member states and the Western Balkan countries. *Economic Research-Ekonomska Istraživanja, 33*(1), 182–203. <https://doi.org/10.1080/1331677X.2019.1708771>
 
-Shapiro, D., MacDonald, D., & Greenlaw, S. A. (2022). *Principles of macroeconomics* (3rd ed.). OpenStax. https://openstax.org/details/books/principles-macroeconomics-3e
+Shapiro, D., MacDonald, D., & Greenlaw, S. A. (2022). *Principles of macroeconomics* (3rd ed.). OpenStax. <https://openstax.org/details/books/principles-macroeconomics-3e>

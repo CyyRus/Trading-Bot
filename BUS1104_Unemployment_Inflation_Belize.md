@@ -94,22 +94,22 @@ Belize has moved from high unemployment and near-zero inflation to record-low un
 
 ## References
 
-Breaking Belize News. (2016, June 29). *Economic stats: Unemployment down, economy shrinks, exports rebound.* https://www.breakingbelizenews.com/2016/06/29/economic-stats-unemployment-down-economy-shrinks-exports-rebound/
+Breaking Belize News. (2016, June 29). *Economic stats: Unemployment down, economy shrinks, exports rebound.* <https://www.breakingbelizenews.com/2016/06/29/economic-stats-unemployment-down-economy-shrinks-exports-rebound/>
 
-FocusEconomics. (n.d.). *Belize inflation.* https://www.focus-economics.com/country-indicator/belize/inflation/
+FocusEconomics. (n.d.). *Belize inflation.* <https://www.focus-economics.com/country-indicator/belize/inflation/>
 
-International Monetary Fund. (2017). *Belize: 2017 Article IV consultation* (Country Report). https://www.imf.org/en/Publications/CR/Issues/2017/09/19/Belize-2017-Article-IV-Consultation-Press-Release-Staff-Report-Informational-Annex-Statement-45264
+International Monetary Fund. (2017). *Belize: 2017 Article IV consultation* (Country Report). <https://www.imf.org/en/Publications/CR/Issues/2017/09/19/Belize-2017-Article-IV-Consultation-Press-Release-Staff-Report-Informational-Annex-Statement-45264>
 
-International Monetary Fund. (2025, September 15). *IMF Executive Board concludes 2025 Article IV consultation with Belize* [Press release]. https://www.imf.org/en/News/Articles/2025/09/15/PR-25295---Belize---IMF-Executive-Board-Concludes-2025-Article-IV-Consultation
+International Monetary Fund. (2025, September 15). *IMF Executive Board concludes 2025 Article IV consultation with Belize* [Press release]. <https://www.imf.org/en/News/Articles/2025/09/15/PR-25295---Belize---IMF-Executive-Board-Concludes-2025-Article-IV-Consultation>
 
-OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction
+OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). <https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction>
 
-Statistical Institute of Belize. (2020). *Labour force survey: September 2020.* https://sib.org.bz/wp-content/uploads/LabourForce_2020-09.pdf
+Statistical Institute of Belize. (2020). *Labour force survey: September 2020.* <https://sib.org.bz/wp-content/uploads/LabourForce_2020-09.pdf>
 
-Statistical Institute of Belize. (2023, January 25). *Consumer price index: December 2022.* http://sib.org.bz/wp-content/uploads/CPI_2022-12.pdf
+Statistical Institute of Belize. (2023, January 25). *Consumer price index: December 2022.* <http://sib.org.bz/wp-content/uploads/CPI_2022-12.pdf>
 
-Statistical Institute of Belize. (2025). *Incidence of poverty and unemployment down to 19.1 percent and 1.9 percent respectively in September 2025.* https://sib.org.bz/incidence-of-poverty-and-unemployment-down-to-19-1-percent-and-1-9-percent-respectively-in-september-2025-the-economy-grows-by-6-1-percent-in-the-third-quarter-of-2025/
+Statistical Institute of Belize. (2025). *Incidence of poverty and unemployment down to 19.1 percent and 1.9 percent respectively in September 2025.* <https://sib.org.bz/incidence-of-poverty-and-unemployment-down-to-19-1-percent-and-1-9-percent-respectively-in-september-2025-the-economy-grows-by-6-1-percent-in-the-third-quarter-of-2025/>
 
-Statistical Institute of Belize. (n.d.). *Consumer price index.* https://sib.org.bz/statistics/economic-statistics/consumer-price-index/
+Statistical Institute of Belize. (n.d.). *Consumer price index.* <https://sib.org.bz/statistics/economic-statistics/consumer-price-index/>
 
-Statista. (n.d.). *Average inflation rate in Belize 1980–2030.* https://www.statista.com/statistics/727056/inflation-rate-in-belize/
+Statista. (n.d.). *Average inflation rate in Belize 1980–2030.* <https://www.statista.com/statistics/727056/inflation-rate-in-belize/>

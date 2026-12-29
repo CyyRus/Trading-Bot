@@ -44,24 +44,24 @@ The evidence supports convergence between Belize and Trinidad and Tobago. Belize
 
 ## References
 
-Belize Tourism Board. (2025). *Belize celebrates record-breaking tourist arrivals in 2024* (as reported by San Pedro Sun). https://www.sanpedrosun.com/business-and-economy/2025/01/14/belize-celebrates-record-breaking-tourist-arrivals-in-2024/
+Belize Tourism Board. (2025). *Belize celebrates record-breaking tourist arrivals in 2024* (as reported by San Pedro Sun). <https://www.sanpedrosun.com/business-and-economy/2025/01/14/belize-celebrates-record-breaking-tourist-arrivals-in-2024/>
 
-GeoRank. (n.d.). *Belize vs. Jamaica: Economy* (World Bank data). https://georank.org/economy/belize/jamaica
+GeoRank. (n.d.). *Belize vs. Jamaica: Economy* (World Bank data). <https://georank.org/economy/belize/jamaica>
 
-IndexMundi. (n.d.). *Belize – GDP per capita* (World Bank data). https://www.indexmundi.com/facts/belize/gdp-per-capita
+IndexMundi. (n.d.). *Belize – GDP per capita* (World Bank data). <https://www.indexmundi.com/facts/belize/gdp-per-capita>
 
-IndexMundi. (n.d.). *Trinidad and Tobago – GDP per capita* (World Bank data). https://www.indexmundi.com/facts/trinidad-and-tobago/gdp-per-capita
+IndexMundi. (n.d.). *Trinidad and Tobago – GDP per capita* (World Bank data). <https://www.indexmundi.com/facts/trinidad-and-tobago/gdp-per-capita>
 
-Inter-American Development Bank. (n.d.). *Belize: Landscape of opportunities* (BIDEconomics). https://publications.iadb.org/publications/english/document/BIDEconomics-Belize-Landscape-of-Opportunities.pdf
+Inter-American Development Bank. (n.d.). *Belize: Landscape of opportunities* (BIDEconomics). <https://publications.iadb.org/publications/english/document/BIDEconomics-Belize-Landscape-of-Opportunities.pdf>
 
-International Monetary Fund. (2024, June 4). *Trinidad and Tobago: IMF Executive Board concludes 2024 Article IV consultation* [Press release]. https://imf.org/en/News/Articles/2024/06/04/pr24200-trinidad-and-tobago-imf-exec-board-concludes-2024-art-iv-consult
+International Monetary Fund. (2024, June 4). *Trinidad and Tobago: IMF Executive Board concludes 2024 Article IV consultation* [Press release]. <https://imf.org/en/News/Articles/2024/06/04/pr24200-trinidad-and-tobago-imf-exec-board-concludes-2024-art-iv-consult>
 
-International Monetary Fund. (2025, September 15). *IMF Executive Board concludes 2025 Article IV consultation with Belize* [Press release]. https://www.imf.org/en/News/Articles/2025/09/15/PR-25295---Belize---IMF-Executive-Board-Concludes-2025-Article-IV-Consultation
+International Monetary Fund. (2025, September 15). *IMF Executive Board concludes 2025 Article IV consultation with Belize* [Press release]. <https://www.imf.org/en/News/Articles/2025/09/15/PR-25295---Belize---IMF-Executive-Board-Concludes-2025-Article-IV-Consultation>
 
-OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction
+OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). <https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction>
 
-Statistical Institute of Belize. (2025). *Incidence of poverty and unemployment down to 19.1 percent and 1.9 percent respectively in September 2025.* https://sib.org.bz/incidence-of-poverty-and-unemployment-down-to-19-1-percent-and-1-9-percent-respectively-in-september-2025-the-economy-grows-by-6-1-percent-in-the-third-quarter-of-2025/
+Statistical Institute of Belize. (2025). *Incidence of poverty and unemployment down to 19.1 percent and 1.9 percent respectively in September 2025.* <https://sib.org.bz/incidence-of-poverty-and-unemployment-down-to-19-1-percent-and-1-9-percent-respectively-in-september-2025-the-economy-grows-by-6-1-percent-in-the-third-quarter-of-2025/>
 
-World Bank. (2025). *Macro poverty outlook: Belize.* https://thedocs.worldbank.org/en/doc/e408a7e21ba62d843bdd90dc37e61b57-0500032021/related/mpo-blz.pdf
+World Bank. (2025). *Macro poverty outlook: Belize.* <https://thedocs.worldbank.org/en/doc/e408a7e21ba62d843bdd90dc37e61b57-0500032021/related/mpo-blz.pdf>
 
-World Bank. (n.d.). *Trinidad and Tobago* [Country data]. https://data.worldbank.org/country/TT
+World Bank. (n.d.). *Trinidad and Tobago* [Country data]. <https://data.worldbank.org/country/TT>

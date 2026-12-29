@@ -54,18 +54,18 @@ In conclusion, Belize's experience supports the textbook view that the Keynesian
 
 ## References
 
-Amandala. (2021). *Motion for salary cuts passed in House.* https://amandala.com.bz/news/motion-for-salary-cuts-passed-in-house/
+Amandala. (2021). *Motion for salary cuts passed in House.* <https://amandala.com.bz/news/motion-for-salary-cuts-passed-in-house/>
 
-Government of Belize Press Office. (2020). *Summary report of unemployment relief program.* https://www.pressoffice.gov.bz/summary-report-of-unemployment-relief-program/
+Government of Belize Press Office. (2020). *Summary report of unemployment relief program.* <https://www.pressoffice.gov.bz/summary-report-of-unemployment-relief-program/>
 
-Inter-American Development Bank. (n.d.). *Belize: Landscape of opportunities* (BIDEconomics). https://publications.iadb.org/publications/english/document/BIDEconomics-Belize-Landscape-of-Opportunities.pdf
+Inter-American Development Bank. (n.d.). *Belize: Landscape of opportunities* (BIDEconomics). <https://publications.iadb.org/publications/english/document/BIDEconomics-Belize-Landscape-of-Opportunities.pdf>
 
-International Monetary Fund. (2024). *Belize: 2024 Article IV consultation* (Country Report No. 24/125). https://www.imf.org/-/media/Files/Publications/CR/2024/English/1BLZEA2024002.ashx
+International Monetary Fund. (2024). *Belize: 2024 Article IV consultation* (Country Report No. 24/125). <https://www.imf.org/-/media/Files/Publications/CR/2024/English/1BLZEA2024002.ashx>
 
-International Monetary Fund. (2025, September 15). *IMF Executive Board concludes 2025 Article IV consultation with Belize* [Press release]. https://www.imf.org/en/News/Articles/2025/09/15/PR-25295---Belize---IMF-Executive-Board-Concludes-2025-Article-IV-Consultation
+International Monetary Fund. (2025, September 15). *IMF Executive Board concludes 2025 Article IV consultation with Belize* [Press release]. <https://www.imf.org/en/News/Articles/2025/09/15/PR-25295---Belize---IMF-Executive-Board-Concludes-2025-Article-IV-Consultation>
 
-OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction
+OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). <https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction>
 
-Statistical Institute of Belize. (2020). *Labour force survey: September 2020.* https://sib.org.bz/wp-content/uploads/LabourForce_2020-09.pdf
+Statistical Institute of Belize. (2020). *Labour force survey: September 2020.* <https://sib.org.bz/wp-content/uploads/LabourForce_2020-09.pdf>
 
-Statistical Institute of Belize. (2025). *Incidence of poverty and unemployment down to 19.1 percent and 1.9 percent respectively in September 2025.* https://sib.org.bz/incidence-of-poverty-and-unemployment-down-to-19-1-percent-and-1-9-percent-respectively-in-september-2025-the-economy-grows-by-6-1-percent-in-the-third-quarter-of-2025/
+Statistical Institute of Belize. (2025). *Incidence of poverty and unemployment down to 19.1 percent and 1.9 percent respectively in September 2025.* <https://sib.org.bz/incidence-of-poverty-and-unemployment-down-to-19-1-percent-and-1-9-percent-respectively-in-september-2025-the-economy-grows-by-6-1-percent-in-the-third-quarter-of-2025/>

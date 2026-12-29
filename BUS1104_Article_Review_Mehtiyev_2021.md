@@ -5,7 +5,7 @@ subtitle: "Mehtiyev, Magda & Vasa (2021) | BUS 1104 Reading"
 
 # Citation (APA 7)
 
-Mehtiyev, J., Magda, R., & Vasa, L. (2021). Exchange rate impacts on international trade. *Economic Annals-XXI, 190*(5-6(2)), 12–22. https://doi.org/10.21003/ea.V190-02
+Mehtiyev, J., Magda, R., & Vasa, L. (2021). Exchange rate impacts on international trade. *Economic Annals-XXI, 190*(5-6(2)), 12–22. <https://doi.org/10.21003/ea.V190-02>
 
 # One-Sentence Summary
 

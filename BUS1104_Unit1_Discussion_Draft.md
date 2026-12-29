@@ -32,14 +32,14 @@ However, Section 6.5 of our textbook reminds us that GDP is not a full measure o
 
 ## References
 
-Business Standard. (2025, January 1). *UPI transactions touch all-time high in December.* https://www.business-standard.com/finance/news/upi-transactions-touch-all-time-high-in-december-125010300498_1.html
+Business Standard. (2025, January 1). *UPI transactions touch all-time high in December.* <https://www.business-standard.com/finance/news/upi-transactions-touch-all-time-high-in-december-125010300498_1.html>
 
-Ministry of Statistics and Programme Implementation. (2025, May 30). *Provisional estimates of annual GDP for 2024-25 and quarterly estimates of GDP for Q4 2024-25* [Press release]. https://www.mospi.gov.in/sites/default/files/press_release/NAD_PR_30may2025.pdf
+Ministry of Statistics and Programme Implementation. (2025, May 30). *Provisional estimates of annual GDP for 2024-25 and quarterly estimates of GDP for Q4 2024-25* [Press release]. <https://www.mospi.gov.in/sites/default/files/press_release/NAD_PR_30may2025.pdf>
 
-Mint. (2025). *Services boost exports to all-time high.* https://www.magzter.com/en/stories/newspaper/Mint-Kolkata/SERVICES-BOOST-EXPORTS-TO-ALLTIME-HIGH
+Mint. (2025). *Services boost exports to all-time high.* <https://www.magzter.com/en/stories/newspaper/Mint-Kolkata/SERVICES-BOOST-EXPORTS-TO-ALLTIME-HIGH>
 
-OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction
+OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). <https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction>
 
-ThePrint. (2024, July 23). *Centre budgets Rs 11.11 lakh crore of capex for 2024-25, roads & railways get nearly 50% of outlay.* https://theprint.in/budget/centre-budgets-rs-11-11-lakh-crore-of-capex-for-2024-25-roads-railways-get-nearly-50-of-outlay/2187603
+ThePrint. (2024, July 23). *Centre budgets Rs 11.11 lakh crore of capex for 2024-25, roads & railways get nearly 50% of outlay.* <https://theprint.in/budget/centre-budgets-rs-11-11-lakh-crore-of-capex-for-2024-25-roads-railways-get-nearly-50-of-outlay/2187603>
 
-World Bank. (2025). *Poverty and equity brief: India.* As reported in https://asianews.network/indias-extreme-poverty-rate-declines-from-27-1-in-2011-12-to-5-3-in-2022-23-world-bank/
+World Bank. (2025). *Poverty and equity brief: India.* As reported in <https://asianews.network/indias-extreme-poverty-rate-declines-from-27-1-in-2011-12-to-5-3-in-2022-23-world-bank/>

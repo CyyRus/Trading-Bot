@@ -47,18 +47,18 @@ The data show relative convergence. India is growing faster per person and the i
 
 ## References
 
-Bureau of Economic Analysis. (2025, February 5). *U.S. international trade in goods and services, December and annual 2024.* https://www.bea.gov/news/2025/us-international-trade-goods-and-services-december-and-annual-2024
+Bureau of Economic Analysis. (2025, February 5). *U.S. international trade in goods and services, December and annual 2024.* <https://www.bea.gov/news/2025/us-international-trade-goods-and-services-december-and-annual-2024>
 
-Federal Reserve Bank of St. Louis. (n.d.). *Gross domestic product per capita for India* [PCAGDPINA646NWDB]. FRED. https://fred.stlouisfed.org/series/PCAGDPINA646NWDB
+Federal Reserve Bank of St. Louis. (n.d.). *Gross domestic product per capita for India* [PCAGDPINA646NWDB]. FRED. <https://fred.stlouisfed.org/series/PCAGDPINA646NWDB>
 
-Federal Reserve Bank of St. Louis. (n.d.). *Gross domestic product per capita for United States* [PCAGDPUSA646NWDB]. FRED. https://fred.stlouisfed.org/data/PCAGDPUSA646NWDB
+Federal Reserve Bank of St. Louis. (n.d.). *Gross domestic product per capita for United States* [PCAGDPUSA646NWDB]. FRED. <https://fred.stlouisfed.org/data/PCAGDPUSA646NWDB>
 
-Ministry of Commerce and Industry. (2025, April). *India's foreign trade: March 2025* [Press release]. https://www.commerce.gov.in/files/d-m-y/PIB-Release_1.pdf
+Ministry of Commerce and Industry. (2025, April). *India's foreign trade: March 2025* [Press release]. <https://www.commerce.gov.in/files/d-m-y/PIB-Release_1.pdf>
 
-Business Standard. (2025, April 17). *Govt efforts help bring retail inflation to 6-year low: Finance Ministry.* https://www.business-standard.com/economy/news/govt-efforts-help-bring-retail-inflation-to-6-year-low-finance-ministry-125041700965_1.html
+Business Standard. (2025, April 17). *Govt efforts help bring retail inflation to 6-year low: Finance Ministry.* <https://www.business-standard.com/economy/news/govt-efforts-help-bring-retail-inflation-to-6-year-low-finance-ministry-125041700965_1.html>
 
-OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction
+OpenStax. (2022). *Principles of macroeconomics* (3rd ed.). <https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction>
 
-Trading Economics. (n.d.). *India GDP per capita.* https://tradingeconomics.com/india/gdp-per-capita
+Trading Economics. (n.d.). *India GDP per capita.* <https://tradingeconomics.com/india/gdp-per-capita>
 
-World Bank. (2025). *Poverty and equity brief: India.* As reported in https://asianews.network/indias-extreme-poverty-rate-declines-from-27-1-in-2011-12-to-5-3-in-2022-23-world-bank/
+World Bank. (2025). *Poverty and equity brief: India.* As reported in <https://asianews.network/indias-extreme-poverty-rate-declines-from-27-1-in-2011-12-to-5-3-in-2022-23-world-bank/>
